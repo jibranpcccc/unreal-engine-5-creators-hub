@@ -1,5 +1,24 @@
 [
   {
+    "id": "unreal-engine-5-creators-hub-reddit-12",
+    "title": "r/cpp High-Performance Graphics Engines",
+    "platform": "Reddit",
+    "category": "C++",
+    "memberCount": "310,000+ members",
+    "description": "Graphics programming with DirectX 12, Vulkan, custom engine architecture, and SIMD optimizations.",
+    "joinUrl": "https://www.reddit.com/r/cpp/",
+    "tags": [
+      "cpp",
+      "vulkan",
+      "directx",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-02"
+  },
+  {
     "id": "unreal-engine-5-creators-hub-telegram-11",
     "title": "Indie Game Developers Channel",
     "platform": "Telegram",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-30"
   },
   {
@@ -489,24 +508,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "unreal-engine-5-creators-hub-reddit-12",
-    "title": "r/cpp High-Performance Graphics Engines",
-    "platform": "Reddit",
-    "category": "C++",
-    "memberCount": "310,000+ members",
-    "description": "Graphics programming with DirectX 12, Vulkan, custom engine architecture, and SIMD optimizations.",
-    "joinUrl": "https://www.reddit.com/r/cpp/",
-    "tags": [
-      "cpp",
-      "vulkan",
-      "directx",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "unreal-engine-5-creators-hub-reddit-13",
