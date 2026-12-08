@@ -1,5 +1,23 @@
 [
   {
+    "id": "unreal-engine-5-creators-hub-discord-15",
+    "title": "Rust Programming Language Discord",
+    "platform": "Discord",
+    "category": "Rust Discord",
+    "memberCount": "95,000+ members",
+    "description": "Dedicated channels for graphics, gamedev, math libraries, and high-performance computing.",
+    "joinUrl": "https://discord.gg/rust-lang",
+    "tags": [
+      "rust",
+      "gamedev",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "unreal-engine-5-creators-hub-telegram-14",
     "title": "Rust Graphics & Systems News Telegram",
     "platform": "Telegram",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -546,23 +564,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "unreal-engine-5-creators-hub-discord-15",
-    "title": "Rust Programming Language Discord",
-    "platform": "Discord",
-    "category": "Rust Discord",
-    "memberCount": "95,000+ members",
-    "description": "Dedicated channels for graphics, gamedev, math libraries, and high-performance computing.",
-    "joinUrl": "https://discord.gg/rust-lang",
-    "tags": [
-      "rust",
-      "gamedev",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "unreal-engine-5-creators-hub-forum-16",
