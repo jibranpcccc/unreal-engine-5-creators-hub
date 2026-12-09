@@ -4,10 +4,17 @@
     <title>Unreal Engine 5 Creators Hub</title>
     <link>https://jibranpcccc.github.io/unreal-engine-5-creators-hub/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 07:23:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:03:41 GMT</lastBuildDate>
     <atom:link href="https://jibranpcccc.github.io/unreal-engine-5-creators-hub/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: Rust Users Forum (Forum)</title>
+      <link>https://users.rust-lang.org</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/unreal-engine-5-creators-hub/#unreal-engine-5-creators-hub-forum-16-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:03:41 GMT</pubDate>
+      <description>Newly verified community added to Unreal Engine 5 Creators Hub: Official community forum discussing systems architecture, SIMD intrinsics, and game engines.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Rust Programming Language Discord (Discord)</title>
       <link>https://discord.gg/rust-lang</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/unreal-engine-5-creators-hub/#unreal-engine-5-creators-hub-discord-15-2026-12-08</guid>
@@ -173,13 +180,6 @@
       <link>https://www.reddit.com/r/linux/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/unreal-engine-5-creators-hub/#unreal-engine-5-creators-hub-reddit-20260929-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:04:25 GMT</pubDate>
-      <description>Newly verified community added to Unreal Engine 5 Creators Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/unreal-engine-5-creators-hub/#unreal-engine-5-creators-hub-reddit-20260929-1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:04:26 GMT</pubDate>
       <description>Newly verified community added to Unreal Engine 5 Creators Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
