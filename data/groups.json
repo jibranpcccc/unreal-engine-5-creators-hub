@@ -1,5 +1,24 @@
 [
   {
+    "id": "unreal-engine-5-creators-hub-reddit-18",
+    "title": "r/Python Blender Addon Scripting",
+    "platform": "Reddit",
+    "category": "Python",
+    "memberCount": "1,250,000+ members",
+    "description": "Writing custom Blender addons using bpy, procedural mesh generators, and batch rendering scripts.",
+    "joinUrl": "https://www.reddit.com/r/Python/",
+    "tags": [
+      "python",
+      "bpy",
+      "addons",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "unreal-engine-5-creators-hub-discord-17",
     "title": "The Programmer's Hangout Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -602,24 +621,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "unreal-engine-5-creators-hub-reddit-18",
-    "title": "r/Python Blender Addon Scripting",
-    "platform": "Reddit",
-    "category": "Python",
-    "memberCount": "1,250,000+ members",
-    "description": "Writing custom Blender addons using bpy, procedural mesh generators, and batch rendering scripts.",
-    "joinUrl": "https://www.reddit.com/r/Python/",
-    "tags": [
-      "python",
-      "bpy",
-      "addons",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "unreal-engine-5-creators-hub-discord-19",
