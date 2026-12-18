@@ -1,5 +1,23 @@
 [
   {
+    "id": "unreal-engine-5-creators-hub-discord-19",
+    "title": "Python Developers Official Discord",
+    "platform": "Discord",
+    "category": "Python Discord",
+    "memberCount": "430,000+ members",
+    "description": "Python community server with support for automation scripts, math libraries, and data formats.",
+    "joinUrl": "https://discord.gg/python",
+    "tags": [
+      "python",
+      "automation",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "unreal-engine-5-creators-hub-reddit-18",
     "title": "r/Python Blender Addon Scripting",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -621,23 +639,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "unreal-engine-5-creators-hub-discord-19",
-    "title": "Python Developers Official Discord",
-    "platform": "Discord",
-    "category": "Python Discord",
-    "memberCount": "430,000+ members",
-    "description": "Python community server with support for automation scripts, math libraries, and data formats.",
-    "joinUrl": "https://discord.gg/python",
-    "tags": [
-      "python",
-      "automation",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "unreal-engine-5-creators-hub-telegram-20",
