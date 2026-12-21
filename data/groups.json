@@ -1,5 +1,24 @@
 [
   {
+    "id": "unreal-engine-5-creators-hub-telegram-20",
+    "title": "Python Scripts & Automation Telegram",
+    "platform": "Telegram",
+    "category": "Scripts",
+    "memberCount": "85,000+ members",
+    "description": "Daily Python scripts for 3D file conversion (OBJ/FBX/glTF), asset renaming, and pipeline automation.",
+    "joinUrl": "https://t.me/python_scripts",
+    "tags": [
+      "telegram",
+      "python",
+      "assets",
+      "scripts"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "unreal-engine-5-creators-hub-discord-19",
     "title": "Python Developers Official Discord",
     "platform": "Discord",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -639,24 +658,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "unreal-engine-5-creators-hub-telegram-20",
-    "title": "Python Scripts & Automation Telegram",
-    "platform": "Telegram",
-    "category": "Scripts",
-    "memberCount": "85,000+ members",
-    "description": "Daily Python scripts for 3D file conversion (OBJ/FBX/glTF), asset renaming, and pipeline automation.",
-    "joinUrl": "https://t.me/python_scripts",
-    "tags": [
-      "telegram",
-      "python",
-      "assets",
-      "scripts"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "unreal-engine-5-creators-hub-reddit-21",
